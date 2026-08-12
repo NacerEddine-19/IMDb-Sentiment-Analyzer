@@ -119,10 +119,6 @@ The project evaluates both models and compares their performance. Detailed resul
 
 **Nacer Eddine Majid**
 
-## Supervisor
-
-**Pr. KICH ISMAIL**
-
 ## Academic Year
 
 2025-2026
